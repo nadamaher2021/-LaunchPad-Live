@@ -1,0 +1,48 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+.explore {
+    transition: all .5s ease-in;
+    background-color:rgb(255, 255, 255) ;color:   rgb(24, 121, 247);;
+}
+
+.explore:hover {
+  background-color: rgb(0, 16, 37);color: rgb(255, 255, 255);
+}
+
+
+.hero-section {
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+}
+.icons{
+  font-size: 100;
+  color: rgb(11, 124, 244);
+}
+.card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    scale: 1.1;
+        transition:all 1s ease-in-out;
+
+}
+.cardImg{
+  height: 300px;
+  object-fit: cover;
+}
+a{
+  text-decoration: none;
+}
+.fa-arrow-up{
+    padding: 20px; transition: all 1s;
+    background-color: rgb(5, 134, 186);color: aliceblue;
+}
+.fa-arrow-up:hover{
+      background-color: rgb(0, 16, 37);color: rgb(255, 255, 255);
+
+}
